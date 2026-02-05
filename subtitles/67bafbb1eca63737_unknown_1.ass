@@ -1,0 +1,312 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.69,0:00:15.94,Default,,0,0,0,,{\an8}Skadoosh.
+Dialogue: 0,0:00:30.45,0:00:32.37,Default,,0,0,0,,{\an8}Ayuh semua, mari ke sini.
+Dialogue: 0,0:00:32.45,0:00:37.20,Default,,0,0,0,,{\an8}Siapa mahu lihat Si Soul Reaper\Ndan kawan-kawannya mati?
+Dialogue: 0,0:00:43.59,0:00:46.93,Default,,0,0,0,,{\an8}Hei, Forouzan, ini dah keterlaluan.
+Dialogue: 0,0:00:47.01,0:00:48.68,Default,,0,0,0,,{\an8}Saya buat silap?
+Dialogue: 0,0:00:49.26,0:00:51.68,Default,,0,0,0,,{\an8}Ya, tapi tiada makhluk yang sempurna.
+Dialogue: 0,0:00:51.77,0:00:53.10,Default,,0,0,0,,{\an8}Itu memang betul.
+Dialogue: 0,0:00:53.18,0:00:57.73,Default,,0,0,0,,{\an8}Oh, Po. Tolonglah.\NPegang tangan ayah awak.
+Dialogue: 0,0:00:57.81,0:01:00.23,Default,,0,0,0,,{\an8}Saya mungkin bekas lanun,
+Dialogue: 0,0:01:01.23,0:01:03.40,Default,,0,0,0,,{\an8}tapi saya masih ayah awak.
+Dialogue: 0,0:01:03.90,0:01:05.11,Default,,0,0,0,,{\an8}Mana saya tahu?
+Dialogue: 0,0:01:05.20,0:01:07.29,Default,,0,0,0,,{\an8}Bagaimana saya tahu apa-apa?
+Dialogue: 0,0:01:07.36,0:01:10.24,Default,,0,0,0,,{\an8}Mana saya nak tahu Rukhmini bukan patung?
+Dialogue: 0,0:01:10.33,0:01:14.42,Default,,0,0,0,,{\an8}Okey, awak perlu atasi\Napa sahaja masalah awak, sekarang juga.
+Dialogue: 0,0:01:14.95,0:01:17.20,Default,,0,0,0,,{\an8}Wah. Ia juga boleh bercakap.
+Dialogue: 0,0:01:17.29,0:01:18.12,Default,,0,0,0,,{\an8}Hei!
+Dialogue: 0,0:01:18.21,0:01:23.97,Default,,0,0,0,,{\an8}Boleh tak awak diam dan dengar\Nsementara saya jelaskan kematian awak?
+Dialogue: 0,0:01:24.05,0:01:27.89,Default,,0,0,0,,{\an8}Ya, apa-apalah, bunuh saya.\NSaya dah tak kisah.
+Dialogue: 0,0:01:27.97,0:01:30.26,Default,,0,0,0,,Oh, Po.
+Dialogue: 0,0:01:32.10,0:01:32.94,Default,,0,0,0,,Jangan risau.
+Dialogue: 0,0:01:33.01,0:01:34.55,Default,,0,0,0,,Saya akan lepaskan kita.
+Dialogue: 0,0:01:46.57,0:01:48.66,Default,,0,0,0,,Ia masih belum sempurna, jadi…
+Dialogue: 0,0:01:56.70,0:02:03.29,Default,,0,0,0,,Kung Fu Panda The Dragon Knight
+Dialogue: 0,0:02:09.47,0:02:13.18,Default,,0,0,0,,Awak telah gunakan Kod Lanun 32457,
+Dialogue: 0,0:02:13.26,0:02:17.85,Default,,0,0,0,,juga dikenali sebagai\NTiga Kali Pertandingan Kemusnahan Khusus
+Dialogue: 0,0:02:19.02,0:02:23.11,Default,,0,0,0,,Maafkan saya, adakah\N"kemusnahan" dijamin akan berlaku?
+Dialogue: 0,0:02:23.19,0:02:26.74,Default,,0,0,0,,Mudah sahaja. Satu-satunya peraturan…
+Dialogue: 0,0:02:27.57,0:02:29.74,Default,,0,0,0,,Ialah tiada peraturan!
+Dialogue: 0,0:02:32.91,0:02:36.29,Default,,0,0,0,,Kecuali peraturan\Nyang saya akan buat nanti.
+Dialogue: 0,0:02:37.58,0:02:38.91,Default,,0,0,0,,Peraturan?
+Dialogue: 0,0:02:39.00,0:02:42.13,Default,,0,0,0,,Apa fungsi peraturan kalau\Nkebenaran tak bermakna?
+Dialogue: 0,0:02:42.21,0:02:45.09,Default,,0,0,0,,Awak tak rasa awak agak berlebihan?
+Dialogue: 0,0:02:45.17,0:02:46.63,Default,,0,0,0,,Po! Tolong fokus!
+Dialogue: 0,0:02:47.30,0:02:50.76,Default,,0,0,0,,Tapi, masih ada harapan.\NAwak masih boleh menang.
+Dialogue: 0,0:02:50.84,0:02:55.39,Default,,0,0,0,,Ada tiga pusingan,\Ndan awak hanya perlu menang satu.
+Dialogue: 0,0:02:56.06,0:02:59.23,Default,,0,0,0,,Saya ingat cara berlawan?\NSaya pernah tahu ke?
+Dialogue: 0,0:02:59.31,0:03:02.94,Default,,0,0,0,,Jika awak menang,\Nawak boleh pergi dari sini.
+Dialogue: 0,0:03:03.02,0:03:05.81,Default,,0,0,0,,Kami akan rampas semula\Nhak kami dari awak.
+Dialogue: 0,0:03:05.90,0:03:08.03,Default,,0,0,0,,- Pedang saya.\N- Tanduk saya!
+Dialogue: 0,0:03:08.11,0:03:09.45,Default,,0,0,0,,Peti kami berisi…
+Dialogue: 0,0:03:10.82,0:03:11.82,Default,,0,0,0,,pakaian!
+Dialogue: 0,0:03:12.86,0:03:13.86,Default,,0,0,0,,Setuju.
+Dialogue: 0,0:03:13.95,0:03:18.29,Default,,0,0,0,,Tapi jika saya menang,\Nsaya akan balas dendam saya,
+Dialogue: 0,0:03:18.37,0:03:21.50,Default,,0,0,0,,bukan hanya pada Ping, tapi awak semua!
+Dialogue: 0,0:03:25.08,0:03:29.38,Default,,0,0,0,,Forouzan, tolonglah!\NKalau masa kita luangkan ini bermaksud…
+Dialogue: 0,0:03:29.46,0:03:31.84,Default,,0,0,0,,Saya tak peduli.
+Dialogue: 0,0:03:31.93,0:03:35.22,Default,,0,0,0,,Okey, dalam hubungan kena ada dua orang.
+Dialogue: 0,0:03:36.76,0:03:38.55,Default,,0,0,0,,Idea yang hebat.
+Dialogue: 0,0:03:38.64,0:03:42.14,Default,,0,0,0,,Apa kata perlawanan dua lawan dua?
+Dialogue: 0,0:03:43.19,0:03:46.94,Default,,0,0,0,,Perlawanan dua lawan dia!
+Dialogue: 0,0:03:51.03,0:03:52.70,Default,,0,0,0,,Siapa mahu mati dulu?
+Dialogue: 0,0:03:57.37,0:03:59.50,Default,,0,0,0,,Awak boleh lakukannya?
+Dialogue: 0,0:03:59.58,0:04:01.21,Default,,0,0,0,,Ya!
+Dialogue: 0,0:04:01.29,0:04:05.54,Default,,0,0,0,,Biar saya berlawan untuk\Nbetulkan semula penilaian moral saya!
+Dialogue: 0,0:04:06.83,0:04:07.71,Default,,0,0,0,,Sudah!
+Dialogue: 0,0:04:08.71,0:04:13.13,Default,,0,0,0,,Saya dengan ini menahan si penipu\Nbernama Luthera dari Landreth,
+Dialogue: 0,0:04:13.22,0:04:15.60,Default,,0,0,0,,dengan nama Ratu England.
+Dialogue: 0,0:04:25.19,0:04:27.90,Default,,0,0,0,,Terima kasih atas tawaran awak.
+Dialogue: 0,0:04:32.65,0:04:33.61,Default,,0,0,0,,Hebat.
+Dialogue: 0,0:04:33.70,0:04:38.87,Default,,0,0,0,,Saya mahu bertumbuk sampai lega, tapi tak,\Nlebih banyak kekecewaan untuk Po.
+Dialogue: 0,0:04:41.70,0:04:43.08,Default,,0,0,0,,- Berhenti.\N- Berhenti.
+Dialogue: 0,0:04:43.16,0:04:45.75,Default,,0,0,0,,Ini akan jadi sangat dramatik.
+Dialogue: 0,0:04:45.83,0:04:49.54,Default,,0,0,0,,Dia tak berhenti bercakap\Ntentang awak sepanjang pelayaran.
+Dialogue: 0,0:04:49.63,0:04:51.42,Default,,0,0,0,,Dia obses.
+Dialogue: 0,0:04:51.50,0:04:54.59,Default,,0,0,0,,Awak buat ia kedengaran pelik.\NSaya ada tugas.
+Dialogue: 0,0:04:54.67,0:04:57.34,Default,,0,0,0,,Apa-apa obsesi cuma bersifat profesional.
+Dialogue: 0,0:04:57.43,0:04:58.76,Default,,0,0,0,,Baiklah.
+Dialogue: 0,0:05:00.47,0:05:01.93,Default,,0,0,0,,Dan untuk lawan awak…
+Dialogue: 0,0:05:03.39,0:05:04.60,Default,,0,0,0,,Saya pilih…
+Dialogue: 0,0:05:06.85,0:05:09.27,Default,,0,0,0,,Stabbit Rabbit.
+Dialogue: 0,0:05:11.40,0:05:12.86,Default,,0,0,0,,Aw.
+Dialogue: 0,0:05:16.57,0:05:18.20,Default,,0,0,0,,Saya tak boleh buat.
+Dialogue: 0,0:05:18.28,0:05:19.82,Default,,0,0,0,,Mereka sangat kecil.
+Dialogue: 0,0:05:20.91,0:05:21.75,Default,,0,0,0,,Lawan!
+Dialogue: 0,0:05:29.04,0:05:29.87,Default,,0,0,0,,Mati!
+Dialogue: 0,0:05:30.46,0:05:31.79,Default,,0,0,0,,Tolong saya!
+Dialogue: 0,0:05:38.01,0:05:39.01,Default,,0,0,0,,Hati-hati!
+Dialogue: 0,0:05:39.64,0:05:40.48,Default,,0,0,0,,Aduh!
+Dialogue: 0,0:05:44.68,0:05:45.89,Default,,0,0,0,,Baiklah!
+Dialogue: 0,0:05:45.98,0:05:50.07,Default,,0,0,0,,Lima belas markah untuk Stabbit Rabbit\Nkerana KO bawah lima minit.
+Dialogue: 0,0:05:50.15,0:05:51.49,Default,,0,0,0,,Ayuh semua!
+Dialogue: 0,0:05:51.56,0:05:53.94,Default,,0,0,0,,- Letakkan taruhan anda!\N- Apa?
+Dialogue: 0,0:05:54.03,0:05:57.58,Default,,0,0,0,,- Rukhmini! Awak lari?\N- Awak bertaruh untuk kami?*
+Dialogue: 0,0:05:57.65,0:05:59.15,Default,,0,0,0,,Kita akan musnah, budak.
+Dialogue: 0,0:05:59.24,0:06:02.54,Default,,0,0,0,,Saya perlu cari duit\Nuntuk keluar dari sini.
+Dialogue: 0,0:06:04.16,0:06:08.21,Default,,0,0,0,,Teruskan! Rukhmini mahu kasut baru!
+Dialogue: 0,0:06:08.96,0:06:13.01,Default,,0,0,0,,Kenapa mereka digelar Stabbit Rabbit\Nkalau mereka tak tikam kita?
+Dialogue: 0,0:06:16.26,0:06:17.30,Default,,0,0,0,,Blade!
+Dialogue: 0,0:06:17.38,0:06:22.39,Default,,0,0,0,,Kawan saya akan dipenggal\Nkerana awak, lanun penipu!
+Dialogue: 0,0:06:25.26,0:06:28.56,Default,,0,0,0,,Po, awak tak pernah\Nbercakap dengan saya begini.
+Dialogue: 0,0:06:30.56,0:06:34.06,Default,,0,0,0,,Saya tak tahu siapa awak\Ndan itu buat saya marah!*
+Dialogue: 0,0:06:35.23,0:06:40.49,Default,,0,0,0,,Po, tolonglah. Ini saya, ayah awak.
+Dialogue: 0,0:06:40.57,0:06:44.87,Default,,0,0,0,,Pegang tangan saya\Nseperti semasa awak masih kecil.
+Dialogue: 0,0:06:44.95,0:06:46.08,Default,,0,0,0,,Ingat tak?
+Dialogue: 0,0:06:49.58,0:06:50.41,Default,,0,0,0,,Tak!
+Dialogue: 0,0:06:57.34,0:06:58.17,Default,,0,0,0,,Aduh!
+Dialogue: 0,0:06:58.67,0:06:59.80,Default,,0,0,0,,Jangan tarik!
+Dialogue: 0,0:06:59.88,0:07:02.09,Default,,0,0,0,,Mana ada, awak yang tarik!
+Dialogue: 0,0:07:09.73,0:07:11.82,Default,,0,0,0,,Satu, dua, tiga,
+Dialogue: 0,0:07:11.89,0:07:13.18,Default,,0,0,0,,tersingkir!
+Dialogue: 0,0:07:15.27,0:07:19.73,Default,,0,0,0,,Simpan pisau awak.\NSaya akan lakukannya selepas semua ini.
+Dialogue: 0,0:07:20.32,0:07:22.57,Default,,0,0,0,,Si arnab menang pusingan pertama.
+Dialogue: 0,0:07:27.66,0:07:29.04,Default,,0,0,0,,- Whoa!\N- Aduh!
+Dialogue: 0,0:07:35.71,0:07:37.75,Default,,0,0,0,,Itu sangat memalukan.
+Dialogue: 0,0:07:37.84,0:07:40.51,Default,,0,0,0,,Cepatnya dia umumkan keputusan?
+Dialogue: 0,0:07:40.59,0:07:42.09,Default,,0,0,0,,Perlawanan ini tak adil.
+Dialogue: 0,0:07:42.18,0:07:43.51,Default,,0,0,0,,Saya benci lanun.
+Dialogue: 0,0:07:44.18,0:07:47.56,Default,,0,0,0,,Ia memang berat sebelah. Jelas sekali.
+Dialogue: 0,0:07:47.64,0:07:51.73,Default,,0,0,0,,Itu lebih pantas daripada\Nyang kita jangka, bukan?
+Dialogue: 0,0:07:55.98,0:07:58.02,Default,,0,0,0,,Itu pertunjukan, bukan?
+Dialogue: 0,0:07:58.11,0:07:59.65,Default,,0,0,0,,Tidak!
+Dialogue: 0,0:08:00.86,0:08:05.36,Default,,0,0,0,,Saya sentiasa fikir bahawa\Nsatu lawan satu lebih seronok.
+Dialogue: 0,0:08:11.79,0:08:14.92,Default,,0,0,0,,Orang seterusnya, awak kenal dia.
+Dialogue: 0,0:08:16.46,0:08:18.00,Default,,0,0,0,,Awak sukakan dia.
+Dialogue: 0,0:08:19.67,0:08:22.09,Default,,0,0,0,,Awak takut dengan dia.
+Dialogue: 0,0:08:24.80,0:08:28.22,Default,,0,0,0,,Meatmasher!
+Dialogue: 0,0:08:30.77,0:08:31.69,Default,,0,0,0,,Ya!
+Dialogue: 0,0:08:43.82,0:08:48.49,Default,,0,0,0,,Kisar daging itu!
+Dialogue: 0,0:08:48.57,0:08:50.61,Default,,0,0,0,,Alamak!
+Dialogue: 0,0:08:50.70,0:08:53.62,Default,,0,0,0,,Kenapa? Awak kenal dia\Nkerana rompak kapal?
+Dialogue: 0,0:08:53.70,0:08:57.00,Default,,0,0,0,,Sebenarnya, ya.
+Dialogue: 0,0:08:57.50,0:09:01.46,Default,,0,0,0,,Tapi kita boleh gunakannya\Nterhadap mereka. Ya?
+Dialogue: 0,0:09:01.55,0:09:04.47,Default,,0,0,0,,Awak juga rompak kapal? Hebat.
+Dialogue: 0,0:09:04.97,0:09:10.06,Default,,0,0,0,,Jadi sekarang, siapa yang saya akan pilih?
+Dialogue: 0,0:09:10.14,0:09:13.77,Default,,0,0,0,,Ya, saya faham.\NAwak mahu saya, pakar kungfu muda.
+Dialogue: 0,0:09:13.85,0:09:15.52,Default,,0,0,0,,Baik, saya uruskan.
+Dialogue: 0,0:09:16.35,0:09:19.10,Default,,0,0,0,,- Secara bersendirian.\N- Kenapa awak begini?
+Dialogue: 0,0:09:19.19,0:09:21.32,Default,,0,0,0,,Kenapa awak tipu saya selama ini?
+Dialogue: 0,0:09:22.19,0:09:25.03,Default,,0,0,0,,Itu tuduhan yang melampau.
+Dialogue: 0,0:09:25.11,0:09:27.20,Default,,0,0,0,,Awak yang dah melampau.
+Dialogue: 0,0:09:28.82,0:09:31.61,Default,,0,0,0,,Saya mahu…
+Dialogue: 0,0:09:33.29,0:09:34.37,Default,,0,0,0,,Si kecil itu.
+Dialogue: 0,0:09:35.20,0:09:37.24,Default,,0,0,0,,Tidak.
+Dialogue: 0,0:09:37.33,0:09:40.71,Default,,0,0,0,,Biar saya bertarung atau saya mengamuk.
+Dialogue: 0,0:09:47.47,0:09:49.56,Default,,0,0,0,,Masuk cepat, tak guna.
+Dialogue: 0,0:09:50.60,0:09:51.52,Default,,0,0,0,,Alamak!
+Dialogue: 0,0:09:51.60,0:09:53.31,Default,,0,0,0,,Meatmasher, ya?
+Dialogue: 0,0:09:53.39,0:09:55.68,Default,,0,0,0,,Jadi maksudnya saya daging.
+Dialogue: 0,0:09:57.35,0:09:59.10,Default,,0,0,0,,Jadi…
+Dialogue: 0,0:09:59.19,0:10:02.44,Default,,0,0,0,,Jangan risau, saya kenal dia.\NSaya boleh bantu awak.
+Dialogue: 0,0:10:03.19,0:10:06.15,Default,,0,0,0,,Itu jika awak mahu makan\Nsemangkuk penipuan.
+Dialogue: 0,0:10:06.24,0:10:07.12,Default,,0,0,0,,Pusingan dua.
+Dialogue: 0,0:10:07.78,0:10:09.03,Default,,0,0,0,,Lawan!
+Dialogue: 0,0:10:10.32,0:10:14.62,Default,,0,0,0,,Hancurkan daging itu!
+Dialogue: 0,0:10:17.00,0:10:20.13,Default,,0,0,0,,Hancurkan daging itu!
+Dialogue: 0,0:10:34.60,0:10:36.81,Default,,0,0,0,,Tolonglah!
+Dialogue: 0,0:10:36.89,0:10:41.69,Default,,0,0,0,,Buat dia tersandung guna kelajuan awak.\NMeatmasher besar, tapi dia perlahan.
+Dialogue: 0,0:10:42.65,0:10:45.57,Default,,0,0,0,,- Bila dia jatuh, awak…\N- Jangan jadi lanun!
+Dialogue: 0,0:10:45.65,0:10:47.74,Default,,0,0,0,,Awak boleh menang dengan kung fu.
+Dialogue: 0,0:10:47.82,0:10:50.82,Default,,0,0,0,,Macam mana saya nak buat?\NOh Tuhan, matilah saya!
+Dialogue: 0,0:10:53.07,0:10:55.16,Default,,0,0,0,,Cukup! Ini bukan tentang awak.
+Dialogue: 0,0:11:08.84,0:11:11.34,Default,,0,0,0,,Awak perlu hina ibu dia!
+Dialogue: 0,0:11:11.43,0:11:14.73,Default,,0,0,0,,Meatmasher sangat sensitif tentang wanita!
+Dialogue: 0,0:11:17.14,0:11:19.77,Default,,0,0,0,,Hancurkan daging itu!
+Dialogue: 0,0:11:24.94,0:11:26.98,Default,,0,0,0,,Saya bencikan ibu awak, tuan!
+Dialogue: 0,0:11:33.36,0:11:34.57,Default,,0,0,0,,Boo!
+Dialogue: 0,0:11:36.24,0:11:38.45,Default,,0,0,0,,Muslihat lama itu masih berkesan!
+Dialogue: 0,0:11:38.54,0:11:40.83,Default,,0,0,0,,Hebat. Tugas yang hebat, Reaper.
+Dialogue: 0,0:11:41.41,0:11:43.54,Default,,0,0,0,,Dapatkan cawan cenderamata
+Dialogue: 0,0:11:43.62,0:11:48.92,Default,,0,0,0,,"Saya lihat kawan bodoh Rukhmini mati\Ndan saya cuma dapat kepala ini!"
+Dialogue: 0,0:11:49.00,0:11:50.88,Default,,0,0,0,,Saya cuma kawan?
+Dialogue: 0,0:11:56.18,0:11:58.52,Default,,0,0,0,,- Ini tak berhasil.\N- Jelas sekali.
+Dialogue: 0,0:12:04.40,0:12:08.20,Default,,0,0,0,,Kesateria minum lepas pertarungan,\Nawak akan tahu kalau…
+Dialogue: 0,0:12:08.27,0:12:11.02,Default,,0,0,0,,Kesateria! Awak boleh panggil kesateria!
+Dialogue: 0,0:12:11.11,0:12:12.90,Default,,0,0,0,,Kelapa saya jatuh.
+Dialogue: 0,0:12:13.65,0:12:17.90,Default,,0,0,0,,Mereka buat rondaan.\NMereka tangkap lanun, kita terlepas!
+Dialogue: 0,0:12:17.99,0:12:19.74,Default,,0,0,0,,Saya tak nak awak terlepas.
+Dialogue: 0,0:12:19.83,0:12:22.00,Default,,0,0,0,,Saya ada misi yang sangat penting!
+Dialogue: 0,0:12:22.08,0:12:24.33,Default,,0,0,0,,Dan saya belum selesaikan misi saya.
+Dialogue: 0,0:12:24.42,0:12:28.59,Default,,0,0,0,,Jika awak belum ditangkap\Nmasa mereka datang, habislah saya!
+Dialogue: 0,0:12:30.84,0:12:32.05,Default,,0,0,0,,Awak tahan saya.
+Dialogue: 0,0:12:34.05,0:12:37.43,Default,,0,0,0,,Kawan awak pula? Saya boleh tangkap?
+Dialogue: 0,0:12:38.26,0:12:42.89,Default,,0,0,0,,Tak. Cuma saya.\NHantar mereka ke England dengan selamat.
+Dialogue: 0,0:12:42.98,0:12:43.81,Default,,0,0,0,,Setuju?
+Dialogue: 0,0:12:47.48,0:12:48.56,Default,,0,0,0,,Awak ada suar?
+Dialogue: 0,0:12:49.48,0:12:54.40,Default,,0,0,0,,Saya dah tak mampu lakukannya.
+Dialogue: 0,0:12:55.82,0:12:59.91,Default,,0,0,0,,Hancurkan daging itu!
+Dialogue: 0,0:13:03.33,0:13:04.62,Default,,0,0,0,,Tolonglah berhasil.
+Dialogue: 0,0:13:20.85,0:13:23.27,Default,,0,0,0,,Ya! Licik!
+Dialogue: 0,0:13:23.35,0:13:24.35,Default,,0,0,0,,Sempurna!
+Dialogue: 0,0:13:26.77,0:13:27.60,Default,,0,0,0,,Ya.
+Dialogue: 0,0:13:31.94,0:13:34.53,Default,,0,0,0,,Saya berjaya?
+Dialogue: 0,0:13:34.61,0:13:35.53,Default,,0,0,0,,Saya berjaya!
+Dialogue: 0,0:13:44.20,0:13:46.12,Default,,0,0,0,,Tidak!
+Dialogue: 0,0:13:46.21,0:13:47.04,Default,,0,0,0,,Apa?
+Dialogue: 0,0:13:49.12,0:13:50.37,Default,,0,0,0,,Oh, uh…
+Dialogue: 0,0:13:55.67,0:13:57.42,Default,,0,0,0,,Nampaknya.
+Dialogue: 0,0:14:02.76,0:14:04.14,Default,,0,0,0,,- Hei!\N- Hei!
+Dialogue: 0,0:14:05.98,0:14:08.15,Default,,0,0,0,,Tidak! Barang saya!
+Dialogue: 0,0:14:09.06,0:14:11.23,Default,,0,0,0,,Satu cawan kelapa.
+Dialogue: 0,0:14:12.61,0:14:14.45,Default,,0,0,0,,Tiga, dua, satu, tersingkir!
+Dialogue: 0,0:14:15.65,0:14:18.95,Default,,0,0,0,,Ping dan kru kalah pusingan kedua.
+Dialogue: 0,0:14:19.03,0:14:20.91,Default,,0,0,0,,Penipu. Awak pukul dia.
+Dialogue: 0,0:14:20.99,0:14:22.66,Default,,0,0,0,,Itu bukan satu lawan satu.
+Dialogue: 0,0:14:22.74,0:14:25.99,Default,,0,0,0,,Sedih betul. Jadi awak akan menangis?
+Dialogue: 0,0:14:26.08,0:14:27.71,Default,,0,0,0,,Itu satu kemungkinan.
+Dialogue: 0,0:14:29.16,0:14:31.50,Default,,0,0,0,,- Tak percaya…\N- Berhenti!
+Dialogue: 0,0:14:31.58,0:14:33.71,Default,,0,0,0,,sepasukan dengan raksasa ini!
+Dialogue: 0,0:14:34.55,0:14:36.51,Default,,0,0,0,,Dahulu saya orang yang berbeza.
+Dialogue: 0,0:14:36.59,0:14:37.55,Default,,0,0,0,,Betul ke?
+Dialogue: 0,0:14:37.63,0:14:40.76,Default,,0,0,0,,Oh Po, berhenti jadi budak nakal!
+Dialogue: 0,0:14:47.47,0:14:50.02,Default,,0,0,0,,Jangan melawan, Ping.
+Dialogue: 0,0:14:50.10,0:14:52.85,Default,,0,0,0,,Awak dilahirkan untuk menipu.
+Dialogue: 0,0:14:52.94,0:14:55.11,Default,,0,0,0,,Awak dilahirkan untuk jadi lanun.
+Dialogue: 0,0:14:55.19,0:14:57.19,Default,,0,0,0,,Boleh tak jangan masuk campur?
+Dialogue: 0,0:14:57.28,0:15:02.04,Default,,0,0,0,,Oh sayangku. Saya rasa\Nawak akan sukakan pusingan ketiga.
+Dialogue: 0,0:15:05.62,0:15:06.91,Default,,0,0,0,,Siapa di sana?
+Dialogue: 0,0:15:06.99,0:15:10.08,Default,,0,0,0,,Rasanya tiada sesiapa.\NSaya akan sambung mengait.
+Dialogue: 0,0:15:12.71,0:15:16.30,Default,,0,0,0,,Kita perlu naik tempat tinggi\Nkalau nak suar ini dilihat.
+Dialogue: 0,0:15:16.38,0:15:17.21,Default,,0,0,0,,Di sana!
+Dialogue: 0,0:15:24.26,0:15:25.80,Default,,0,0,0,,Siapa awak?
+Dialogue: 0,0:15:25.89,0:15:27.18,Default,,0,0,0,,Apa?
+Dialogue: 0,0:15:27.26,0:15:30.93,Default,,0,0,0,,Pakaian awak. Tak nampak seperti lanun.
+Dialogue: 0,0:15:31.02,0:15:33.15,Default,,0,0,0,,Tapi, saya seorang lanun!
+Dialogue: 0,0:15:33.23,0:15:35.07,Default,,0,0,0,,Saya adalah…
+Dialogue: 0,0:15:35.94,0:15:38.11,Default,,0,0,0,,seorang lanun kaya, terima kasih.
+Dialogue: 0,0:15:38.82,0:15:40.32,Default,,0,0,0,,Sebenarnya…
+Dialogue: 0,0:15:42.20,0:15:44.37,Default,,0,0,0,,awak seperti kesateria.
+Dialogue: 0,0:15:45.53,0:15:48.49,Default,,0,0,0,,Jauhkan diri awak\Ndaripada isteri lanun saya!
+Dialogue: 0,0:15:53.92,0:15:54.75,Default,,0,0,0,,Apa?
+Dialogue: 0,0:15:57.17,0:15:59.51,Default,,0,0,0,,Maaf. Saya lebih rela mati.
+Dialogue: 0,0:16:00.71,0:16:03.00,Default,,0,0,0,,Kesateria tak guna! Saya dah agak!
+Dialogue: 0,0:16:07.47,0:16:09.06,Default,,0,0,0,,Tarik saya ke atas.
+Dialogue: 0,0:16:13.60,0:16:14.73,Default,,0,0,0,,Kalaulah kita ada…
+Dialogue: 0,0:16:18.52,0:16:19.35,Default,,0,0,0,,Apa?
+Dialogue: 0,0:16:22.70,0:16:25.04,Default,,0,0,0,,Nampak bagus untuk si palsu.
+Dialogue: 0,0:16:25.91,0:16:27.66,Default,,0,0,0,,Kenapa kita masih digari?
+Dialogue: 0,0:16:27.74,0:16:31.49,Default,,0,0,0,,Kunci itu mungkin tercicir\Nmasa bertarung dengan arnab.
+Dialogue: 0,0:16:32.16,0:16:34.41,Default,,0,0,0,,Awak memang bodoh.
+Dialogue: 0,0:16:35.71,0:16:38.92,Default,,0,0,0,,Betul sangkaan saya.
+Dialogue: 0,0:16:43.34,0:16:48.22,Default,,0,0,0,,Tuan-tuan dan puan-puan,\Njaguh terakhir anda ialah…
+Dialogue: 0,0:16:48.30,0:16:49.80,Default,,0,0,0,,Ratu anda.
+Dialogue: 0,0:16:49.89,0:16:53.44,Default,,0,0,0,,Forouzan!
+Dialogue: 0,0:16:54.02,0:16:58.23,Default,,0,0,0,,Saya dah tunggu 30 tahun untuk ini,\Npengkhianat.
+Dialogue: 0,0:16:58.73,0:17:00.86,Default,,0,0,0,,- Pengkhianat!\N- Ayuh, Forouzan!
+Dialogue: 0,0:17:07.82,0:17:11.03,Default,,0,0,0,,- Akhirnya. Mari kita lakukannya.\N- Sebentar! Tidak!
+Dialogue: 0,0:17:12.12,0:17:13.91,Default,,0,0,0,,Dia akan main kotor, Po.
+Dialogue: 0,0:17:14.00,0:17:16.21,Default,,0,0,0,,Betul ke? Saya harap begitu.
+Dialogue: 0,0:17:16.83,0:17:20.13,Default,,0,0,0,,Lawan saya. Saya yang awak mahukan. Ayuh!
+Dialogue: 0,0:17:21.75,0:17:26.17,Default,,0,0,0,,Saya mahu awak lihat saya\Nmusnahkan kehidupan yang awak pilih.
+Dialogue: 0,0:17:26.26,0:17:28.18,Default,,0,0,0,,Ikut suka awak, Ratu Lanun.
+Dialogue: 0,0:17:28.26,0:17:32.14,Default,,0,0,0,,Awak takkan boleh sakiti\Nsaya macam ayah saya.
+Dialogue: 0,0:17:33.93,0:17:35.60,Default,,0,0,0,,Kita baru kenal,
+Dialogue: 0,0:17:35.68,0:17:40.02,Default,,0,0,0,,dan saya boleh lihat\Nbahawa awak bukan budak nakal.
+Dialogue: 0,0:17:40.98,0:17:42.82,Default,,0,0,0,,Saya budak nakal sebenarnya.
+Dialogue: 0,0:17:45.15,0:17:47.11,Default,,0,0,0,,Wah! Okey! Awak tahu saya tipu!
+Dialogue: 0,0:17:47.20,0:17:48.24,Default,,0,0,0,,Saya budak baik!
+Dialogue: 0,0:17:57.58,0:18:00.21,Default,,0,0,0,,Kenapa awak ada\Ndua pedang tapi saya tiada?
+Dialogue: 0,0:18:01.88,0:18:04.13,Default,,0,0,0,,Saya yang buat peraturan, ingat?
+Dialogue: 0,0:18:11.60,0:18:14.10,Default,,0,0,0,,Aduh! Sakitnya muka saya!
+Dialogue: 0,0:18:19.90,0:18:21.15,Default,,0,0,0,,Rambut nakal saya!
+Dialogue: 0,0:18:28.53,0:18:29.45,Default,,0,0,0,,Ya!
+Dialogue: 0,0:18:32.37,0:18:33.96,Default,,0,0,0,,Ya! Adakah saya…
+Dialogue: 0,0:18:39.50,0:18:41.13,Default,,0,0,0,,Jari saya panas!
+Dialogue: 0,0:18:42.29,0:18:43.13,Default,,0,0,0,,Po!
+Dialogue: 0,0:18:43.21,0:18:47.76,Default,,0,0,0,,Awak perlu dengar cakap saya.\NBaling pasir. Main kotor!
+Dialogue: 0,0:18:47.84,0:18:51.68,Default,,0,0,0,,Saya tak nak jadi macam ayah.\NSaya nak bersendirian.
+Dialogue: 0,0:18:51.76,0:18:54.89,Default,,0,0,0,,Mungkin awak lanun tapi bukan saya!
+Dialogue: 0,0:18:59.06,0:19:02.31,Default,,0,0,0,,Betul. Saya salah.
+Dialogue: 0,0:19:02.40,0:19:06.70,Default,,0,0,0,,Saya ini lanun. Saya takkan mampu ubah.
+Dialogue: 0,0:19:06.78,0:19:07.61,Default,,0,0,0,,Maaf.
+Dialogue: 0,0:19:08.19,0:19:10.94,Default,,0,0,0,,Tapi, ini yang terbaik saya buat,
+Dialogue: 0,0:19:11.03,0:19:15.12,Default,,0,0,0,,takdir saya, ialah menjadi ayah awak!
+Dialogue: 0,0:19:15.20,0:19:16.45,Default,,0,0,0,,Apa?
+Dialogue: 0,0:19:30.38,0:19:31.88,Default,,0,0,0,,Ada kata-kata akhir?
+Dialogue: 0,0:19:33.80,0:19:34.63,Default,,0,0,0,,Po!
+Dialogue: 0,0:19:39.56,0:19:40.64,Default,,0,0,0,,Ursa Major!
+Dialogue: 0,0:20:05.67,0:20:08.55,Default,,0,0,0,,Tiga, dua, satu,
+Dialogue: 0,0:20:08.63,0:20:09.55,Default,,0,0,0,,tersingkir!
+Dialogue: 0,0:20:12.01,0:20:12.84,Default,,0,0,0,,Nak?
+Dialogue: 0,0:20:15.51,0:20:19.06,Default,,0,0,0,,Saya tak reti jadi jahat.\NPandai awak besarkan saya.
+Dialogue: 0,0:20:19.97,0:20:25.35,Default,,0,0,0,,Oh tidak, anakku. Awak memang jahat,\Ntapi dalam cara yang hebat.
+Dialogue: 0,0:20:25.44,0:20:27.19,Default,,0,0,0,,Saya rasa kagum.
+Dialogue: 0,0:20:30.44,0:20:34.28,Default,,0,0,0,,Itu fasa memberontak\Npaling singkat saya pernah lihat.
+Dialogue: 0,0:20:36.74,0:20:38.20,Default,,0,0,0,,Oh, sebentar.
+Dialogue: 0,0:20:41.08,0:20:43.54,Default,,0,0,0,,Cepat beritahu dia, kita menang.
+Dialogue: 0,0:20:43.62,0:20:47.04,Default,,0,0,0,,Awak tersingkir dengan\Nperaturan tak masuk akal.
+Dialogue: 0,0:20:50.80,0:20:51.97,Default,,0,0,0,,Baiklah.
+Dialogue: 0,0:20:54.72,0:20:55.55,Default,,0,0,0,,Ya!
+Dialogue: 0,0:20:57.68,0:21:02.18,Default,,0,0,0,,Ini agak hebat. Saya cuma harap\Nawak tak begitu bencikan keluarga kami.
+Dialogue: 0,0:21:03.06,0:21:07.11,Default,,0,0,0,,Benci dan cinta\Nadalah perkara yang sama, budak.
+Dialogue: 0,0:21:07.60,0:21:09.85,Default,,0,0,0,,Pahlawan ini hebat, Ping.
+Dialogue: 0,0:21:09.94,0:21:11.73,Default,,0,0,0,,Saya agak kagum.
+Dialogue: 0,0:21:19.49,0:21:21.16,Default,,0,0,0,,Hati-hati punggung saya.
+Dialogue: 0,0:21:21.91,0:21:23.33,Default,,0,0,0,,Hei, mana Blade?
+Dialogue: 0,0:21:33.51,0:21:37.06,Default,,0,0,0,,Awak mungkin guna kesateria untuk lari,
+Dialogue: 0,0:21:37.13,0:21:39.38,Default,,0,0,0,,dan tinggalkan saya sekali lagi.
+Dialogue: 0,0:21:39.47,0:21:40.47,Default,,0,0,0,,Namun begitu…
+Dialogue: 0,0:21:41.14,0:21:44.39,Default,,0,0,0,,saya dah mula percaya bahawa\Nawak seorang yang jujur.
+Dialogue: 0,0:21:44.98,0:21:50.53,Default,,0,0,0,,Tapi kesateria lain takkan percayakannya.\NAwak berjanji akan pergi dengan aman?
+Dialogue: 0,0:21:51.86,0:21:55.41,Default,,0,0,0,,Asalkan kawan-kawan\Nselamat sampai England.
+Dialogue: 0,0:22:02.20,0:22:05.95,Default,,0,0,0,,Lanun-lanun ini tak tahu\Napa yang akan berlaku kepada mereka.
+Dialogue: 0,0:22:18.51,0:22:19.35,Default,,0,0,0,,Lihat?
+Dialogue: 0,0:22:21.01,0:22:22.26,Default,,0,0,0,,Lihat, bunga api!
+Dialogue: 0,0:22:27.68,0:22:29.31,Default,,0,0,0,,Itu bukan bunga api.
+Dialogue: 0,0:22:30.19,0:22:31.32,Default,,0,0,0,,Nanti dulu, apa?
+Dialogue: 0,0:22:31.94,0:22:33.61,Default,,0,0,0,,Kesateria datang!
+Dialogue: 0,0:22:34.48,0:22:35.31,Default,,0,0,0,,Apa?
+Dialogue: 0,0:23:05.31,0:23:10.32,Default,,0,0,0,,Terjemahan sari kata oleh: Muhd Syamil

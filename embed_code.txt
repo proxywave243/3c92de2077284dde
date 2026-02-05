@@ -1,0 +1,11 @@
+Video URL:
+https://proxywave243.github.io/player/?list=https://raw.githubusercontent.com/proxywave243/3c92de2077284dde/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://proxywave243.github.io/player/?list=https://raw.githubusercontent.com/proxywave243/3c92de2077284dde/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English (SDH)): https://user-images.lasyhost.tech/subtitles/0895acbc8e95fb180c49b71d74efbcc3.ass
+  - unknown (Malay): https://user-images.lasyhost.tech/subtitles/24b72c4038c1da49c18f46dd2af96927.ass
+  - hin (Hindi (Forced)): https://user-images.lasyhost.tech/subtitles/b8d27b0dc2aa7ebba367c2621c783770.ass
+  - jpn (Japanese): https://user-images.lasyhost.tech/subtitles/e46c44df2680c16661cc7e51830b1eb9.ass
